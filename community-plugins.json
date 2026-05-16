@@ -25891,5 +25891,12 @@
     "author": "Dong Yang",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Extensible syntax highlighting for custom and missing Obsidian code block languages.",
     "repo": "ydd0729/obsidian-custom-code-highlight"
+  },
+  {
+    "id": "better-footnote",
+    "name": "Better Footnote",
+    "author": "AlcatrazYU",
+    "description": "A writing-focused footnote sidebar for editing, navigating, and preserving context in academic Markdown notes.",
+    "repo": "AlcatrazYU/better-footnote"
   }
 ]
